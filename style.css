@@ -1,0 +1,180 @@
+/* Fonte fofa */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff0f6; /* rosa pastel */
+  color: #333;
+}
+
+/* Cabeçalho */
+header {
+  background: #ff4d88; 
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1.2em;
+}
+
+/* Menu de navegação */
+nav {
+  background: #ff80aa;
+  padding: 15px;
+  text-align: center;
+  border-radius: 15px;
+  margin: 10px 20px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1em;
+  transition: transform 0.2s;
+}
+
+nav a:hover {
+  transform: scale(1.1);
+}
+
+/* Seção de produtos */
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 25px;
+}
+
+/* Cards de produtos */
+.card {
+  background: white;
+  border-radius: 25px;
+  padding: 20px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.card h3 {
+  margin: 15px 0 10px;
+  color: #ff3366;
+  font-size: 1.4em;
+}
+
+.card p {
+  font-size: 1.1em;
+  font-weight: 600;
+  color: #333;
+}
+
+.card img {
+  width: 80%;       /* diminui o tamanho para 80% do card */
+  max-width: 200px; /* garante que não fique enorme em telas grandes */
+  border-radius: 20px;
+  margin: 0 auto;   /* centraliza a imagem */
+  display: block;
+}
+
+/* Botões de comprar */
+.btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 20px;
+  background: #ff4d88;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 1.1em;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  background: #e6005c;
+  transform: scale(1.05);
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  background: #ff4d88;
+  color: white;
+  padding: 40px 20px 20px 20px;
+  margin-top: 20px;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+}
+
+/* Sobre a loja no rodapé */
+footer .sobre {
+  background: #ffe6f0;
+  color: #333;
+  padding: 25px 20px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+}
+
+footer .sobre h2 {
+  color: #ff4d88;
+  margin-bottom: 15px;
+}
+
+footer .sobre p {
+  max-width: 700px;
+  margin: 0 auto 12px;
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+/* Contato no rodapé */
+footer .contato {
+  margin: 20px 0;
+}
+
+footer .contato h2 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+footer .contato p {
+  margin: 5px 0;
+}
+
+.btn-contato {
+  display: inline-block;
+  padding: 12px 20px;
+  margin: 5px;
+  background: white;
+  color: #ff4d88;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: 0.3s, transform 0.2s;
+}
+
+.btn-contato:hover {
+  background: #ffe6f0;
+  transform: scale(1.05);
+}
