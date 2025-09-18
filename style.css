@@ -3,13 +3,13 @@ body {
   font-family: 'Poppins', Arial, sans-serif;
   margin: 0;
   padding: 0;
-  background: #fff0f6; /* rosa pastel */
+  background: #ffe4e0; /* rosa pastel */
   color: #333;
 }
 
 /* Cabeçalho */
 header {
-  background: #ff4d88; 
+  background: #ff6b6b; 
   color: white;
   padding: 30px 20px;
   text-align: center;
@@ -91,9 +91,9 @@ nav a:hover {
 
 .card img {
   width: 80%;       /* diminui o tamanho para 80% do card */
-  max-width: 200px; /* garante que não fique enorme em telas grandes */
+  max-width: 200px; 
   border-radius: 20px;
-  margin: 0 auto;   /* centraliza a imagem */
+  margin: 0 auto;   /* centralizar a imagem */
   display: block;
 }
 
